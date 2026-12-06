@@ -1,7 +1,9 @@
 # data-analysis-and-visualization-projects
 A collection of two machine learning projects involving climate risk and health prediction, and financial stress prediction
 Data Analysis and Visualization Projects Overview
+
 Good day,
+
 This repository contains two machine learning projects focused on applying data analysis, exploratory data analysis, data preprocessing, visualization and predictive modelling to real-world problems.
 
 The projects cover:
