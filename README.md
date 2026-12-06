@@ -80,14 +80,15 @@ Tools and Technologies
 - Scikit-learn
 - Jupyter Notebook
 
----
 
 Repository Structure
 
-- "Climate Risk and Health Prediction/" — Climate dataset and supporting files.
-- "Financial Stress/" — Financial dataset and supporting files.
-- "notebooks/" — Jupyter notebook containing the project analyses and models.
-- "README.md" — Project documentation.
+- Climate Risk and Health Prediction — Climate dataset and supporting files.
+- Financial Stress — Financial dataset and supporting files.
+-.gitignore
+- Data Analysis and Visualization — Jupyter notebook containing the project analyses and models.
+- Notebooks
+- README.md — Project documentation.
 
 
 These projects demonstrate the application of data analysis, visualization and machine learning techniques to investigate patterns and develop predictive models. Thank you
